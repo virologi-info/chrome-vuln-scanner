@@ -29,6 +29,10 @@ python3 chrome-vuln-checker-en.py --version 150.0.7871.125 --json result.json
 python3 chrome-vuln-checker-en.py
 ```
 
+## Example report (screenshot)
+
+![Chrome vulnerability report](chrome-vuln-report-screenshot.png)
+
 ## The HTML report includes
 
 - **Status banner** — VULNERABLE (red) or SAFE (green)
